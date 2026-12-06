@@ -99,6 +99,4 @@ something I want to practice in future projects.
 
 ### 3. Where did you reject or redirect the AI's approach, and how did you know?
 
-[Describe a real moment when you corrected or redirected
-the AI. Explain what the AI suggested, how you noticed
-the problem, and what you changed.]
+[During the development of my dashboard, I noticed an indentation problem in the code suggested by AI. The dashboard section was not working correctly because the `st.header()` line was not properly aligned. I corrected the indentation and ran the application again to check the result. This helped me understand why indentation is important in Python and why I should always test AI-generated code instead of assuming it is correct.]
