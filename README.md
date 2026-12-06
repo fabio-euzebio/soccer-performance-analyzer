@@ -76,3 +76,29 @@ soccer-performance-analyzer/
 Try the Soccer Performance Analyzer online:
 
 [Launch Application](https://soccer-performance-analyzer-6ssrtvrrls8vornolnuyrk.streamlit.app)
+
+## AI-Use Reflection
+
+### 1. What did the AI help you do that you couldn't have done alone?
+
+AI helped me learn how to use Streamlit to turn my Python
+code into an interactive web application. Before this
+project, I did not know how to create a dashboard with
+interactive charts and dropdown menus. AI also helped me
+understand how to connect player statistics to visual
+charts and publish my application online.
+
+### 2. What did you not learn because the AI did it for you?
+
+I still need more practice with Streamlit syntax and
+interactive charts. I understand what the dashboard does
+and how the player statistics are calculated, but I
+would probably need documentation or additional help
+to recreate the entire dashboard from memory. This is
+something I want to practice in future projects.
+
+### 3. Where did you reject or redirect the AI's approach, and how did you know?
+
+[Describe a real moment when you corrected or redirected
+the AI. Explain what the AI suggested, how you noticed
+the problem, and what you changed.]
