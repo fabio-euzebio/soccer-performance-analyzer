@@ -70,3 +70,9 @@ soccer-performance-analyzer/
 - **players.csv:** Stores registered player data.
 - **requirements.txt:** Contains the required Python library.
 - **README.md:** Explains the project and how to run it.
+
+## Live Demo
+
+Try the Soccer Performance Analyzer online:
+
+[Launch Application](https://soccer-performance-analyzer-6ssrtvrrls8vornolnuyrk.streamlit.app)
